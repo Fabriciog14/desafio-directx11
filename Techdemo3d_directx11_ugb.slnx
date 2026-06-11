@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Techdemo3d_directx11_ugb/Techdemo3d_directx11_ugb.vcxproj" Id="384b7d12-92de-45c6-bf13-3fcaa2f638af" />
+</Solution>
